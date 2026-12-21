@@ -10,11 +10,11 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "dash";
-  version = "0.5.13.5";
+  version = "0.5.13.6";
 
   src = fetchurl {
-    url = "https://git.kernel.org/pub/scm/utils/dash/dash.git/snapshot/dash-${finalAttrs.version}.tar.gz";
-    hash = "sha256-U2IuUd8P16KVBVLP4NoL7pv8FRB4TnUrYurMSbN3bTM=";
+    url = "http://gondor.apana.org.au/~herbert/dash/files/dash-${finalAttrs.version}.tar.gz";
+    hash = "sha256-JqrEdvR2zvORxgDLBkQX2CpUZdj8fE/VYVjCduhlOME=";
   };
 
   patches = [
